@@ -1,5 +1,5 @@
 {
- "last_episode": 9,
+ "last_episode": 10,
  "episodes": [
   {
    "n": 1,
@@ -54,6 +54,12 @@
    "title": "Kuzgun",
    "summary": "A man in a black coat with a silver ring steps out: the man from the door. Kuzgun (voiced, villain filter) offers a bag of money for the map and the key, gives them until tomorrow and vanishes. They do not touch the bag.",
    "ending": "Ama dükkana döndüğümde, kapı ardına kadar açıktı."
+  },
+  {
+   "n": 10,
+   "title": "Ret",
+   "summary": "The shop is ransacked: shelves stripped, books torn on the floor. A strange phone on the counter rings (Gizli Numara, Mühür mark as avatar). Kuzgun (voiced): 'Kararınızı verdiniz mi, Deniz Hanım?' Deniz: 'Haritayı asla alamayacaksın.' Kuzgun: 'Yanlış cevap.' The line dies.",
+   "ending": "Telefon kapandı. Ve aklıma tek bir soru geldi. Harita, hâlâ burada mıydı?"
   }
  ],
  "total_episodes": 48,
@@ -62,7 +68,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-19T19:00:00+03:00",
+ "next_slot": "2026-12-20T13:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -94,6 +100,11 @@
    "n": 9,
    "video_id": "zmS0dOtJUpk",
    "publish_at": "2026-12-19T13:00:00+03:00"
+  },
+  {
+   "n": 10,
+   "video_id": "pYdRposmMgE",
+   "publish_at": "2026-12-19T19:00:00+03:00"
   }
  ],
  "published_before": [
