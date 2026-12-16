@@ -1,0 +1,114 @@
+{
+ "last_episode": 9,
+ "episodes": [
+  {
+   "n": 1,
+   "title": "Ciltteki Sır",
+   "summary": "Hook: knock at midnight, a man at the door wants the map. Flashback 3 hours: Deniz cuts the thick binding of a 130-year-old book, finds a map of Istanbul with streets that exist on no map; corner note 'Bulan, bekçi olur.'; her grandfather's photo shows him holding the same book. Knock; Kuzgun through the door: 'Açın, Deniz Hanım. Sizde bana ait bir şey var.'",
+   "ending": "Ve ben, kapıyı açtım."
+  },
+  {
+   "n": 2,
+   "title": "Gece Ziyaretçisi",
+   "summary": "Deniz opens the door: nobody. Wet footprints; on the glass a ring print with a strange mark; she saw the mark on the map. The grandfather's diary has the same mark on its last page and two words: 'Kapıyı açma.' Too late: her phone rings.",
+   "ending": "Çünkü tam o anda, telefonum çaldı. Arayan, dedemdi."
+  },
+  {
+   "n": 3,
+   "title": "Dedemin Numarası",
+   "summary": "Caller is Rıza, the grandfather's old friend, who kept his phone: 'O haritayı kimseye gösterme. Onlar seni izliyor.' The line dies; Deniz runs to the window: a black car with lights off across the street.",
+   "ending": "Ve o an, farlar yandı."
+  },
+  {
+   "n": 4,
+   "title": "Kayıp Sayfa",
+   "summary": "The car leaves. Sleepless night: a page of the diary was carefully torn out; on the next page, pencil rubbing reveals half-readable pressed letters ('Saat k..l..si / ü..nc.. ta..').",
+   "ending": "Sabahın beşinde, telefonu aldım. Ve Emre'yi aradım."
+  },
+  {
+   "n": 5,
+   "title": "Emre",
+   "summary": "Emre (childhood friend, taxi driver) arrives at 6 am, laughs, then sees the map and stops. In the taxi through Balat a black car follows every turn; Emre speeds up.",
+   "ending": "Ve önümüzde, yol bitti."
+  },
+  {
+   "n": 6,
+   "title": "Limon ve Ateş",
+   "summary": "Dead end; the black car stops behind them, nobody gets out; they reverse and escape. Grandfather's saying 'Sırlar, ateşte okunur': over a candle the hidden ink appears: 'Saat kulesi, üçüncü taş.' At the bottom, a name.",
+   "ending": "Bir isim. Leyla."
+  },
+  {
+   "n": 7,
+   "title": "Leyla",
+   "summary": "They find Leyla, an archaeology student. She laughs that the map is a tourist fake, then sees the Mühür mark and goes pale.",
+   "ending": "Bu işareti daha önce gördüm, dedi. Amcamın evinde."
+  },
+  {
+   "n": 8,
+   "title": "Üçüncü Taş",
+   "summary": "Leyla will not explain her uncle. At midnight the three count the stones of the clock tower; under the lighter third stone: a brass key with the mark. The tower clock strikes.",
+   "ending": "Ve karanlıkta biri, ellerini çırptı."
+  },
+  {
+   "n": 9,
+   "title": "Kuzgun",
+   "summary": "A man in a black coat with a silver ring steps out: the man from the door. Kuzgun (voiced, villain filter) offers a bag of money for the map and the key, gives them until tomorrow and vanishes. They do not touch the bag.",
+   "ending": "Ama dükkana döndüğümde, kapı ardına kadar açıktı."
+  }
+ ],
+ "total_episodes": 48,
+ "slots": [
+  "13:00",
+  "19:00"
+ ],
+ "timezone": "Europe/Istanbul (+03:00)",
+ "next_slot": "2026-12-19T19:00:00+03:00",
+ "youtube_account": "212197",
+ "scheduled": [
+  {
+   "n": 4,
+   "video_id": "WhR3GjHvnHc",
+   "publish_at": "2026-12-16T19:00:00+03:00"
+  },
+  {
+   "n": 5,
+   "video_id": "AtaGvdWFZcQ",
+   "publish_at": "2026-12-17T13:00:00+03:00"
+  },
+  {
+   "n": 6,
+   "video_id": "6pu_4DhS8ZY",
+   "publish_at": "2026-12-17T19:00:00+03:00"
+  },
+  {
+   "n": 7,
+   "video_id": "ZGipmaK8JNc",
+   "publish_at": "2026-12-18T13:00:00+03:00"
+  },
+  {
+   "n": 8,
+   "video_id": "JZ3O-yLAOA8",
+   "publish_at": "2026-12-18T19:00:00+03:00"
+  },
+  {
+   "n": 9,
+   "video_id": "zmS0dOtJUpk",
+   "publish_at": "2026-12-19T13:00:00+03:00"
+  }
+ ],
+ "published_before": [
+  {
+   "n": 1,
+   "video_id": "3EovgDoT0-Y"
+  },
+  {
+   "n": 2,
+   "video_id": "nv-aVMo4Ttc"
+  },
+  {
+   "n": 3,
+   "video_id": "k5IvZojZexk"
+  }
+ ],
+ "series_finished_notified": false
+}
