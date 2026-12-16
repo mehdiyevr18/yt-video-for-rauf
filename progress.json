@@ -127,7 +127,19 @@
   "2026-12-16: analytics last 7 days returned no rows yet (new channel / data lag); no series playlist exists."
  ],
  "pending_built": [
-  11,
-  12
+  {
+   "n": 11,
+   "title": "Boş Raf",
+   "yt_title": "Hırsızlar Tek Bir Şey Aldı: Dedemin Günlüğü | Bölüm 11",
+   "summary": "Deniz runs to the top shelf: the map is safe inside an old red book (Divan). Relief, then the desk drawer: the grandfather's diary is gone. Leyla asks what was in it; 'Her şey. Haritanın nasıl okunacağı bile.'",
+   "ending": "Ve o an, yerde kırmızı bir şey parladı."
+  },
+  {
+   "n": 12,
+   "title": "Mühür",
+   "yt_title": "Kırmızı Mührün Arkasında 1890 Yazıyordu | Bölüm 12",
+   "summary": "On the floor: a red wax seal with the mark (circle, cross, line), same as map and ring. Leyla goes pale: 'Bu bir imza değil, bu bir uyarı. Mühür artık seni tanıyor.' Deniz turns it over. End of part 1.",
+   "ending": "Arkasında bir tarih vardı. Bin sekiz yüz doksan."
+  }
  ]
 }
