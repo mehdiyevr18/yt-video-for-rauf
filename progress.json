@@ -121,5 +121,13 @@
    "video_id": "k5IvZojZexk"
   }
  ],
- "series_finished_notified": false
+ "series_finished_notified": false,
+ "notes": [
+  "2026-12-16: Windsor.ai trial allows only 1 YouTube upload per day (resets midnight Pacific). Episodes 11 and 12 are written, voiced and built but NOT uploaded. Their voice lines are in kit/eps/vo_pending (copy to /home/claude/eps/vo), configs in kit/eps/e11 and kit/eps/e12: rebuild with build_ep.py (no TTS needed), then upload one per run. Titles: 11 'Hırsızlar Tek Bir Şey Aldı: Dedemin Günlüğü | Bölüm 11'; 12 'Kırmızı Mührün Arkasında 1890 Yazıyordu | Bölüm 12'. Rauf was told; until he upgrades Windsor, upload at most 1 per run.",
+  "2026-12-16: analytics last 7 days returned no rows yet (new channel / data lag); no series playlist exists."
+ ],
+ "pending_built": [
+  11,
+  12
+ ]
 }
