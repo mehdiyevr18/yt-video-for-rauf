@@ -6,10 +6,21 @@ Repo layout: `RUNBOOK.md` (this), `plan.md` (48-episode map), `progress.json` (s
 
 ## 0. Decide what to make this run
 
+**Windsor.ai is on the free trial: only 1 YouTube upload per day (the day resets at midnight Pacific = 08:00 UTC).** So every run uploads at most ONE video.
+
+**0a. Standalone queue first (Rauf's order, 2026-12-17).** Read `standalone/queue.json`. If any item has `status: "pending"`, this run uploads ONLY the first pending item and makes no serial episode:
+- push nothing new: the mp4 is already in the repo at `item.file`; its public link is `https://raw.githubusercontent.com/mehdiyevr18/yt-video-for-rauf/main/<item.file>`.
+- youtube_upload_video with the item's title, description, tags, category_id, `made_for_kids false`, `privacy_status "private"`, `publish_at` = today 16:00 Europe/Istanbul (+03:00) if that is at least 2 hours away, otherwise tomorrow 16:00.
+- on success: set the item's `status` to `uploaded`, add `video_id` and `publish_at`, `git rm` the mp4, commit, push. Then stop the run (no message to Rauf).
+- If the upload is refused for the daily limit, stop quietly; the next run tries again.
+Only when no item is pending does the serial continue below.
+
+**0b. Serial.**
+
 Read `progress.json`.
 - If `last_episode` is 48: every episode exists. If `series_finished_notified` is false, send Rauf the finish message (step 8) with push, set it true, commit, push. Then stop.
-- Count the episodes in `scheduled` whose `publish_at` is still in the future (use the real current time). **Target: keep about one week queued (14 episodes).** Make `min(3, 48 - last_episode, 14 - queued)` episodes this run (at least 1 if the queue is below 14). If the queue already holds 14 or more, stop without making anything.
-- Schedule slots: two a day, **13:00 and 19:00 Europe/Istanbul (+03:00)**. Each new episode takes `next_slot`; then advance it (13:00 → 19:00 same day, 19:00 → 13:00 next day). If `next_slot` is already in the past (a run was missed), move it to the first slot at least 2 hours from now.
+- If `pending_built` holds an already-built episode, upload that one (rebuild it with build_ep.py if the mp4 is gone). Otherwise make exactly ONE new episode this run (the free plan cannot upload more).
+- **While on the free plan: one episode a day at 19:00 Europe/Istanbul (+03:00).** The slot is the first 19:00 that is at least 2 hours from now and later than the last scheduled episode. (If Rauf upgrades Windsor so more uploads go through, go back to two a day, 13:00 and 19:00, keeping about one week queued.)
 
 ## 1. Set up (every run starts with an empty machine)
 

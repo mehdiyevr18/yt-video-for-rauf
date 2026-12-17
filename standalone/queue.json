@@ -1,0 +1,69 @@
+{
+ "note": "Standalone test Shorts Rauf asked to upload one per day BEFORE the serial continues. Upload the first entry with status 'pending', then mark it 'uploaded' with video_id and publish_at, and delete its mp4 from the repo.",
+ "publish_time_istanbul": "16:00",
+ "items": [
+  {
+   "file": "standalone/zam.mp4",
+   "status": "pending",
+   "title": "1999'da benzin 7 ayda 2 katına çıktı ⛽",
+   "description": "1999'da 1 litre benzin ocakta 211 bin, yıl sonunda 553 bin liraydı. Enflasyon %65... Sen 90'larda en çok hangi zammı hatırlıyorsun? Yorumlara yaz 👇\n\n#shorts #nostalji #90lar #1999 #zam #benzin",
+   "tags": [
+    "1999",
+    "nostalji",
+    "90lar",
+    "zam",
+    "benzin fiyatı",
+    "enflasyon",
+    "eski fiyatlar",
+    "shorts"
+   ],
+   "category_id": "22"
+  },
+  {
+   "file": "standalone/gece.mp4",
+   "status": "pending",
+   "title": "Gece 3'te taksime binen kadın 27 yıl önce kaybolmuştu 😨",
+   "description": "Gece üçte bir kadın taksime bindi ve Balat'a gitmek istedi... Sonunu tahmin edebildin mi? Yorumlara yaz 👇\n\n#shorts #hikaye #gizem #gerilim #istanbul #balat",
+   "tags": [
+    "korku hikayesi",
+    "gizemli hikaye",
+    "taksi",
+    "balat",
+    "gece hikayesi",
+    "kısa hikaye",
+    "shorts"
+   ],
+   "category_id": "1"
+  },
+  {
+   "file": "standalone/sarnic.mp4",
+   "status": "pending",
+   "title": "Yerebatan'daki Medusa başı neden ters duruyor? 🐍",
+   "description": "İstanbul'un altında 1500 yıllık bir sarnıç, 336 sütun ve iki gizemli Medusa başı... Sen o yüzün gözlerine bakar mıydın? 👇\n\n#shorts #tarih #istanbul #yerebatan #medusa #bilinmeyentarih",
+   "tags": [
+    "yerebatan sarnıcı",
+    "medusa",
+    "istanbul tarihi",
+    "bilinmeyen tarih",
+    "bizans",
+    "shorts"
+   ],
+   "category_id": "27"
+  },
+  {
+   "file": "standalone/kahve.mp4",
+   "status": "pending",
+   "title": "Osmanlı'da kahve içmek 1 dönem yasaktı ☕",
+   "description": "Sultan IV. Murat döneminde İstanbul'daki kahvehaneler kapatıldı... Sen o dönemde yaşasan kahveden vazgeçer miydin? 👇\n\n#shorts #tarih #osmanlı #kahve #istanbul #bilinmeyentarih",
+   "tags": [
+    "osmanlı tarihi",
+    "kahve yasağı",
+    "4. murat",
+    "türk kahvesi",
+    "bilinmeyen tarih",
+    "shorts"
+   ],
+   "category_id": "27"
+  }
+ ]
+}
