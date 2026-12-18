@@ -4,7 +4,7 @@
  "items": [
   {
    "file": "standalone/zam.mp4",
-   "status": "pending",
+   "status": "uploaded",
    "title": "1999'da benzin 7 ayda 2 katına çıktı ⛽",
    "description": "1999'da 1 litre benzin ocakta 211 bin, yıl sonunda 553 bin liraydı. Enflasyon %65... Sen 90'larda en çok hangi zammı hatırlıyorsun? Yorumlara yaz 👇\n\n#shorts #nostalji #90lar #1999 #zam #benzin",
    "tags": [
@@ -17,7 +17,9 @@
     "eski fiyatlar",
     "shorts"
    ],
-   "category_id": "22"
+   "category_id": "22",
+   "video_id": "3yRKIQZxXi0",
+   "publish_at": "2026-12-18T16:00:00+03:00"
   },
   {
    "file": "standalone/gece.mp4",
