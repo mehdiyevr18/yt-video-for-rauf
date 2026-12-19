@@ -23,7 +23,7 @@
   },
   {
    "file": "standalone/gece.mp4",
-   "status": "pending",
+   "status": "uploaded",
    "title": "Gece 3'te taksime binen kadın 27 yıl önce kaybolmuştu 😨",
    "description": "Gece üçte bir kadın taksime bindi ve Balat'a gitmek istedi... Sonunu tahmin edebildin mi? Yorumlara yaz 👇\n\n#shorts #hikaye #gizem #gerilim #istanbul #balat",
    "tags": [
@@ -35,7 +35,9 @@
     "kısa hikaye",
     "shorts"
    ],
-   "category_id": "1"
+   "category_id": "1",
+   "video_id": "og2Nu5Bg5Y0",
+   "publish_at": "2026-12-20T16:00:00+03:00"
   },
   {
    "file": "standalone/sarnic.mp4",
