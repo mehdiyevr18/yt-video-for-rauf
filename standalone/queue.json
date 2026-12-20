@@ -41,7 +41,7 @@
   },
   {
    "file": "standalone/sarnic.mp4",
-   "status": "pending",
+   "status": "uploaded",
    "title": "Yerebatan'daki Medusa başı neden ters duruyor? 🐍",
    "description": "İstanbul'un altında 1500 yıllık bir sarnıç, 336 sütun ve iki gizemli Medusa başı... Sen o yüzün gözlerine bakar mıydın? 👇\n\n#shorts #tarih #istanbul #yerebatan #medusa #bilinmeyentarih",
    "tags": [
@@ -52,7 +52,9 @@
     "bizans",
     "shorts"
    ],
-   "category_id": "27"
+   "category_id": "27",
+   "video_id": "vrxYEKDTkpQ",
+   "publish_at": "2026-12-21T16:00:00+03:00"
   },
   {
    "file": "standalone/kahve.mp4",
