@@ -58,7 +58,7 @@
   },
   {
    "file": "standalone/kahve.mp4",
-   "status": "pending",
+   "status": "uploaded",
    "title": "Osmanlı'da kahve içmek 1 dönem yasaktı ☕",
    "description": "Sultan IV. Murat döneminde İstanbul'daki kahvehaneler kapatıldı... Sen o dönemde yaşasan kahveden vazgeçer miydin? 👇\n\n#shorts #tarih #osmanlı #kahve #istanbul #bilinmeyentarih",
    "tags": [
@@ -69,7 +69,9 @@
     "bilinmeyen tarih",
     "shorts"
    ],
-   "category_id": "27"
+   "category_id": "27",
+   "video_id": "3iHh7BJaelA",
+   "publish_at": "2026-12-22T16:00:00+03:00"
   }
  ]
 }
