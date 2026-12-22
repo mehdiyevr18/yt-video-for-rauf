@@ -1,5 +1,5 @@
 {
- "last_episode": 10,
+ "last_episode": 11,
  "episodes": [
   {
    "n": 1,
@@ -60,6 +60,12 @@
    "title": "Ret",
    "summary": "The shop is ransacked: shelves stripped, books torn on the floor. A strange phone on the counter rings (Gizli Numara, Mühür mark as avatar). Kuzgun (voiced): 'Kararınızı verdiniz mi, Deniz Hanım?' Deniz: 'Haritayı asla alamayacaksın.' Kuzgun: 'Yanlış cevap.' The line dies.",
    "ending": "Telefon kapandı. Ve aklıma tek bir soru geldi. Harita, hâlâ burada mıydı?"
+  },
+  {
+   "n": 11,
+   "title": "Boş Raf",
+   "summary": "Deniz runs to the top shelf: the map is safe inside an old red book (Divan). Relief, then the desk drawer: the grandfather's diary is gone. Leyla asks what was in it; 'Her şey. Haritanın nasıl okunacağı bile.'",
+   "ending": "Ve o an, yerde kırmızı bir şey parladı."
   }
  ],
  "total_episodes": 48,
@@ -68,7 +74,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-20T13:00:00+03:00",
+ "next_slot": "2026-12-23T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -105,6 +111,11 @@
    "n": 10,
    "video_id": "pYdRposmMgE",
    "publish_at": "2026-12-19T19:00:00+03:00"
+  },
+  {
+   "n": 11,
+   "video_id": "FD8yrzC6WTs",
+   "publish_at": "2026-12-22T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -127,16 +138,10 @@
   "2026-12-16: analytics last 7 days returned no rows yet (new channel / data lag); no series playlist exists.",
   "2026-12-17 (run 22:14 UTC Dec 16): ep11 rebuilt fine, upload refused by Windsor daily limit (ep10 already used the Dec 16 Pacific day). Still pending; next run (new Pacific day) should upload ep11 to slot 2026-12-20T13:00+03:00. At 1 upload/day the queue shrinks by 1/day; it runs dry around Dec 22 unless Rauf upgrades.",
   "2026-12-17 analytics (last 7d): Bölüm 1 1137 views, avg 18.2 s, 37.7% viewed. Retention drops after the hook; keep the first 5 s fast and visual. Episodes 2-3 show no rows yet.",
-  "2026-12-17: the Dec 17 (Pacific) Windsor upload was used for a separate test Short (1999 prices, video tDh1SbqQRtg) that Rauf asked for. Ep11 upload in the next run may be refused for that day; retry on the following run."
+  "2026-12-17: the Dec 17 (Pacific) Windsor upload was used for a separate test Short (1999 prices, video tDh1SbqQRtg) that Rauf asked for. Ep11 upload in the next run may be refused for that day; retry on the following run.",
+  "2026-12-22: standalone queue finished; serial resumed. Ep11 uploaded (FD8yrzC6WTs) for 2026-12-22 19:00. Ep12 is still pending_built (rebuild, no TTS) for 2026-12-23 19:00."
  ],
  "pending_built": [
-  {
-   "n": 11,
-   "title": "Boş Raf",
-   "yt_title": "Hırsızlar Tek Bir Şey Aldı: Dedemin Günlüğü | Bölüm 11",
-   "summary": "Deniz runs to the top shelf: the map is safe inside an old red book (Divan). Relief, then the desk drawer: the grandfather's diary is gone. Leyla asks what was in it; 'Her şey. Haritanın nasıl okunacağı bile.'",
-   "ending": "Ve o an, yerde kırmızı bir şey parladı."
-  },
   {
    "n": 12,
    "title": "Mühür",
