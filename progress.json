@@ -1,5 +1,5 @@
 {
- "last_episode": 11,
+ "last_episode": 12,
  "episodes": [
   {
    "n": 1,
@@ -66,6 +66,12 @@
    "title": "Boş Raf",
    "summary": "Deniz runs to the top shelf: the map is safe inside an old red book (Divan). Relief, then the desk drawer: the grandfather's diary is gone. Leyla asks what was in it; 'Her şey. Haritanın nasıl okunacağı bile.'",
    "ending": "Ve o an, yerde kırmızı bir şey parladı."
+  },
+  {
+   "n": 12,
+   "title": "Mühür",
+   "summary": "On the floor: a red wax seal with the mark (circle, cross, line), same as map and ring. Leyla goes pale: 'Bu bir imza değil, bu bir uyarı. Mühür artık seni tanıyor.' Deniz turns it over. End of part 1.",
+   "ending": "Arkasında bir tarih vardı. Bin sekiz yüz doksan."
   }
  ],
  "total_episodes": 48,
@@ -74,7 +80,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-23T19:00:00+03:00",
+ "next_slot": "2026-12-24T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -116,6 +122,11 @@
    "n": 11,
    "video_id": "FD8yrzC6WTs",
    "publish_at": "2026-12-22T19:00:00+03:00"
+  },
+  {
+   "n": 12,
+   "video_id": "ZI02qPU3wNg",
+   "publish_at": "2026-12-23T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -140,15 +151,8 @@
   "2026-12-17 analytics (last 7d): Bölüm 1 1137 views, avg 18.2 s, 37.7% viewed. Retention drops after the hook; keep the first 5 s fast and visual. Episodes 2-3 show no rows yet.",
   "2026-12-17: the Dec 17 (Pacific) Windsor upload was used for a separate test Short (1999 prices, video tDh1SbqQRtg) that Rauf asked for. Ep11 upload in the next run may be refused for that day; retry on the following run.",
   "2026-12-22: standalone queue finished; serial resumed. Ep11 uploaded (FD8yrzC6WTs) for 2026-12-22 19:00. Ep12 is still pending_built (rebuild, no TTS) for 2026-12-23 19:00.",
-  "2026-12-22 analytics (last 7d): best retention Bölüm 4 (67%, 'dedemin günlüğünden 1 sayfa koparılmıştı') and Bölüm 3 (59%, 'Ölmüş dedemin numarası beni aradı'): hooks about the dead grandfather + a concrete eerie detail hold best; Bölüm 2 (40%, vague 'kimse yoktu') weakest. Keep hooks concrete and personal."
+  "2026-12-22 analytics (last 7d): best retention Bölüm 4 (67%, 'dedemin günlüğünden 1 sayfa koparılmıştı') and Bölüm 3 (59%, 'Ölmüş dedemin numarası beni aradı'): hooks about the dead grandfather + a concrete eerie detail hold best; Bölüm 2 (40%, vague 'kimse yoktu') weakest. Keep hooks concrete and personal.",
+  "2026-12-23: Ep12 uploaded (ZI02qPU3wNg) for 2026-12-23 19:00. Part 1 done; pending_built empty. Next run writes and voices ep13 (needs chatterbox TTS) for 2026-12-24 19:00."
  ],
- "pending_built": [
-  {
-   "n": 12,
-   "title": "Mühür",
-   "yt_title": "Kırmızı Mührün Arkasında 1890 Yazıyordu | Bölüm 12",
-   "summary": "On the floor: a red wax seal with the mark (circle, cross, line), same as map and ring. Leyla goes pale: 'Bu bir imza değil, bu bir uyarı. Mühür artık seni tanıyor.' Deniz turns it over. End of part 1.",
-   "ending": "Arkasında bir tarih vardı. Bin sekiz yüz doksan."
-  }
- ]
+ "pending_built": []
 }
