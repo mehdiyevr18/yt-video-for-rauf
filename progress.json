@@ -1,5 +1,5 @@
 {
- "last_episode": 12,
+ "last_episode": 13,
  "episodes": [
   {
    "n": 1,
@@ -72,6 +72,12 @@
    "title": "Mühür",
    "summary": "On the floor: a red wax seal with the mark (circle, cross, line), same as map and ring. Leyla goes pale: 'Bu bir imza değil, bu bir uyarı. Mühür artık seni tanıyor.' Deniz turns it over. End of part 1.",
    "ending": "Arkasında bir tarih vardı. Bin sekiz yüz doksan."
+  },
+  {
+   "n": 13,
+   "title": "İşaretin Anlamı",
+   "summary": "Leyla takes the seal: 1890 is the year seven men swore an oath in Istanbul and called themselves Mühür (old sepia group photo, fezzes, the mark on the wall). Leyla opens the map and puts her finger on the red circle: 'Bunu koruyorlardı. Yerin altındaki bir şeyi.' Uploaded title: '130 Yıllık Cemiyet Yerin Altında Ne Saklıyor? | Bölüm 13'.",
+   "ending": "Dairenin yanında, tek bir kelime vardı. Sarnıç."
   }
  ],
  "total_episodes": 48,
@@ -80,7 +86,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-24T19:00:00+03:00",
+ "next_slot": "2026-12-25T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -127,6 +133,11 @@
    "n": 12,
    "video_id": "ZI02qPU3wNg",
    "publish_at": "2026-12-23T19:00:00+03:00"
+  },
+  {
+   "n": 13,
+   "video_id": "4NfAn8wUy8Y",
+   "publish_at": "2026-12-24T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -153,7 +164,9 @@
   "2026-12-22: standalone queue finished; serial resumed. Ep11 uploaded (FD8yrzC6WTs) for 2026-12-22 19:00. Ep12 is still pending_built (rebuild, no TTS) for 2026-12-23 19:00.",
   "2026-12-22 analytics (last 7d): best retention Bölüm 4 (67%, 'dedemin günlüğünden 1 sayfa koparılmıştı') and Bölüm 3 (59%, 'Ölmüş dedemin numarası beni aradı'): hooks about the dead grandfather + a concrete eerie detail hold best; Bölüm 2 (40%, vague 'kimse yoktu') weakest. Keep hooks concrete and personal.",
   "2026-12-23: Ep12 uploaded (ZI02qPU3wNg) for 2026-12-23 19:00. Part 1 done; pending_built empty. Next run writes and voices ep13 (needs chatterbox TTS) for 2026-12-24 19:00.",
-  "2026-12-23 analytics (last 7d): question hooks with a concrete object work (Bölüm 6 'Ateşte çıkan isim: Leyla kim?' 107%, 1999 döner Short 91%); Bölüm 4 still strong (67%). Vague hooks (Bölüm 2, 32%) weakest. No playlist yet."
+  "2026-12-23 analytics (last 7d): question hooks with a concrete object work (Bölüm 6 'Ateşte çıkan isim: Leyla kim?' 107%, 1999 döner Short 91%); Bölüm 4 still strong (67%). Vague hooks (Bölüm 2, 32%) weakest. No playlist yet.",
+  "2026-12-24: Ep13 written, voiced, built (26.6 s) and uploaded (4NfAn8wUy8Y) for 2026-12-24 19:00. First cut was 35 s: keep scripts to ~8 lines / ~55 words to land 24-28 s. New art: society.png, map_finger.png, map_sarnic.png (kit/ep1/draw_ep13.py). TTS got OOM-killed once mid-run; restart skips finished lines.",
+  "2026-12-24 analytics (last 7d): Bölüm 3 (dead grandfather's number) 72%, Bölüm 6 question hook 107%, 1999 döner question Short 91%; Bölüm 5 (1260 views) and 8 (1112) ~52%. Bölüm 2 vague hook weakest (27%). Concrete question/number hooks keep winning. No playlist yet."
  ],
  "pending_built": []
 }
