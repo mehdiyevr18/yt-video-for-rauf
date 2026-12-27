@@ -1,5 +1,5 @@
 {
- "last_episode": 15,
+ "last_episode": 16,
  "episodes": [
   {
    "n": 1,
@@ -90,6 +90,12 @@
    "title": "Suyun Altında",
    "summary": "Hook: in a 130-year-old cistern, a column had a keyhole. They go down the stone steps; flashlights light columns rising from the water. Leyla checks the map: the red circle is exactly here. On one column Deniz sees the Mühür mark with a small hole in its centre. She takes out the brass key: it fits the lock. Uploaded title: '130 yıllık sütunda bir anahtar deliği vardı | Bölüm 15'.",
    "ending": "Anahtarı çevirdim. Ve duvarın içinden, bir ses geldi."
+  },
+  {
+   "n": 16,
+   "title": "Açılan Duvar",
+   "summary": "Hook: the cistern wall opened onto a hidden staircase. An old gear turns inside the stones; the wall beside the column slides aside; narrow steps lead down. The steps have no dust at all; Leyla whispers that someone has passed here. Footsteps behind them. Uploaded title: '130 yıllık sarnıçta gizli bir kapı açıldı 😨 | Bölüm 16'.",
+   "ending": "Tam o anda, arkamızdan ayak sesleri geldi. Suyun içinde, biri bize doğru yürüyordu."
   }
  ],
  "total_episodes": 48,
@@ -98,7 +104,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-27T19:00:00+03:00",
+ "next_slot": "2026-12-28T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -160,6 +166,11 @@
    "n": 15,
    "video_id": "Ek0Iwpx3ULw",
    "publish_at": "2026-12-26T19:00:00+03:00"
+  },
+  {
+   "n": 16,
+   "video_id": "QkgBHmrjqyQ",
+   "publish_at": "2026-12-27T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -192,7 +203,9 @@
   "2026-12-25: Ep14 written, voiced, built (27.1 s) and uploaded (WksLGiCripk) for 2026-12-25 19:00. New art: plans.png, courtyard.png, hatch_mark.png, hatch_open.png (kit/ep1/draw_ep14.py). TTS OOM-killed once again; restart fine. faster-whisper: pass a librosa array (av open() fails on file path).",
   "2026-12-25 analytics (last 7d): Bölüm 11 (227 views) 74% - 'Hırsızlar tek bir şey aldı' concrete-object hook holds; Bölüm 8 (1114) 52%, Bölüm 5 54%; 1999 benzin Short 1081 views 49%, Yerebatan 318 views 45%. No playlist yet.",
   "2026-12-26: Ep15 written, voiced, built (28.5 s after dropping one line; first cut 31.9 s) and uploaded (Ek0Iwpx3ULw) for 2026-12-26 19:00. New art: cistern.png, column_mark.png, column_key.png (kit/ep1/draw_ep15.py). Very short TTS phrases ('Tam oturdu.') come out garbled: give each part 3+ words. TTS OOM-killed once; restart fine.",
-  "2026-12-26 analytics (last 7d): Bölüm 12 (949 views) 48%, Bölüm 11 (228) 74%, Yerebatan Short 318 views 45%, 1999 döner Short 72%, Bölüm 8 57%. Concrete object/number hooks keep winning; no playlist yet."
+  "2026-12-26 analytics (last 7d): Bölüm 12 (949 views) 48%, Bölüm 11 (228) 74%, Yerebatan Short 318 views 45%, 1999 döner Short 72%, Bölüm 8 57%. Concrete object/number hooks keep winning; no playlist yet.",
+  "2026-12-27: Ep16 written, voiced, built (25.8 s, 8 lines/52 words) and uploaded (QkgBHmrjqyQ) for 2026-12-27 19:00. New art: wall_open.png, steps_clean.png, cistern_figure.png (kit/ep1/draw_ep16.py). Avoid leyla_whisper.png in cistern scenes (daytime campus background). TTS OOM-killed once; restart fine.",
+  "2026-12-27 analytics (last 7d): Bölüm 12 1063 views 48%, Bölüm 13 740 views 48%, Bölüm 11 228 views 74%, Yerebatan Short 318 views 45%. Newer episodes now gaining views; '130 yıllık' number hooks hold ~48%. No playlist yet."
  ],
  "pending_built": []
 }
