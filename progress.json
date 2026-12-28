@@ -1,5 +1,5 @@
 {
- "last_episode": 16,
+ "last_episode": 17,
  "episodes": [
   {
    "n": 1,
@@ -96,6 +96,12 @@
    "title": "Açılan Duvar",
    "summary": "Hook: the cistern wall opened onto a hidden staircase. An old gear turns inside the stones; the wall beside the column slides aside; narrow steps lead down. The steps have no dust at all; Leyla whispers that someone has passed here. Footsteps behind them. Uploaded title: '130 yıllık sarnıçta gizli bir kapı açıldı 😨 | Bölüm 16'.",
    "ending": "Tam o anda, arkamızdan ayak sesleri geldi. Suyun içinde, biri bize doğru yürüyordu."
+  },
+  {
+   "n": 17,
+   "title": "Kaçış",
+   "summary": "Hook: in the dark cistern three men were walking towards us. Black coats: Kuzgun's men. Emre shouts 'Hemen koşun!'; they run through the water up the steps; Emre slams the iron hatch behind them; breathless in the courtyard they jump into the taxi; Emre floors it. Uploaded title: 'Sarnıçta 3 adam bize doğru yürüyordu 😨 | Bölüm 17'.",
+   "ending": "Ama dikiz aynasında, iki far yanıp söndü."
   }
  ],
  "total_episodes": 48,
@@ -104,7 +110,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-28T19:00:00+03:00",
+ "next_slot": "2026-12-29T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -171,6 +177,11 @@
    "n": 16,
    "video_id": "QkgBHmrjqyQ",
    "publish_at": "2026-12-27T19:00:00+03:00"
+  },
+  {
+   "n": 17,
+   "video_id": "yWc-9Vtn5Ps",
+   "publish_at": "2026-12-28T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -205,7 +216,9 @@
   "2026-12-26: Ep15 written, voiced, built (28.5 s after dropping one line; first cut 31.9 s) and uploaded (Ek0Iwpx3ULw) for 2026-12-26 19:00. New art: cistern.png, column_mark.png, column_key.png (kit/ep1/draw_ep15.py). Very short TTS phrases ('Tam oturdu.') come out garbled: give each part 3+ words. TTS OOM-killed once; restart fine.",
   "2026-12-26 analytics (last 7d): Bölüm 12 (949 views) 48%, Bölüm 11 (228) 74%, Yerebatan Short 318 views 45%, 1999 döner Short 72%, Bölüm 8 57%. Concrete object/number hooks keep winning; no playlist yet.",
   "2026-12-27: Ep16 written, voiced, built (25.8 s, 8 lines/52 words) and uploaded (QkgBHmrjqyQ) for 2026-12-27 19:00. New art: wall_open.png, steps_clean.png, cistern_figure.png (kit/ep1/draw_ep16.py). Avoid leyla_whisper.png in cistern scenes (daytime campus background). TTS OOM-killed once; restart fine.",
-  "2026-12-27 analytics (last 7d): Bölüm 12 1063 views 48%, Bölüm 13 740 views 48%, Bölüm 11 228 views 74%, Yerebatan Short 318 views 45%. Newer episodes now gaining views; '130 yıllık' number hooks hold ~48%. No playlist yet."
+  "2026-12-27 analytics (last 7d): Bölüm 12 1063 views 48%, Bölüm 13 740 views 48%, Bölüm 11 228 views 74%, Yerebatan Short 318 views 45%. Newer episodes now gaining views; '130 yıllık' number hooks hold ~48%. No playlist yet.",
+  "2026-12-28: Ep17 written, voiced, built (27.2 s, 9 lines/45 words) and uploaded (yWc-9Vtn5Ps) for 2026-12-28 19:00. New art: cistern_men.png, emre_shout.png, run_up.png (kit/ep1/draw_ep17.py). TTS OOM-killed once; restart fine. Ep18 continues from the flashing headlights in the mirror (Emre loses the tail; unknown message).",
+  "2026-12-28 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 860 views 48%, Bölüm 11 228 views 74%, Bölüm 14 118 views 98% (early, small sample), Yerebatan Short 317 views 45%. Sarnıç/number hooks holding; no playlist yet."
  ],
  "pending_built": []
 }
