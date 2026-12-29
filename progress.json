@@ -1,5 +1,5 @@
 {
- "last_episode": 17,
+ "last_episode": 18,
  "episodes": [
   {
    "n": 1,
@@ -102,6 +102,12 @@
    "title": "Kaçış",
    "summary": "Hook: in the dark cistern three men were walking towards us. Black coats: Kuzgun's men. Emre shouts 'Hemen koşun!'; they run through the water up the steps; Emre slams the iron hatch behind them; breathless in the courtyard they jump into the taxi; Emre floors it. Uploaded title: 'Sarnıçta 3 adam bize doğru yürüyordu 😨 | Bölüm 17'.",
    "ending": "Ama dikiz aynasında, iki far yanıp söndü."
+  },
+  {
+   "n": 18,
+   "title": "Emre'nin Planı",
+   "summary": "Hook: at midnight a black car would not leave our tail. Emre grips the wheel ('Sıkı tutunun'), turns into a dark narrow alley, kills the lights and waits in the shadow; the black car speeds past. Silence; Emre laughs: 'Onları kaybettik.' Then Emre's phone buzzes: a message from an unknown number at 00:47, preview starts 'Deniz,'. Uploaded title: 'Gece 00:47'de bilinmeyen numaradan mesaj geldi | Bölüm 18'.",
+   "ending": "Ve mesajın ilk kelimesi, benim adımdı."
   }
  ],
  "total_episodes": 48,
@@ -110,7 +116,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-29T19:00:00+03:00",
+ "next_slot": "2026-12-30T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -182,6 +188,11 @@
    "n": 17,
    "video_id": "yWc-9Vtn5Ps",
    "publish_at": "2026-12-28T19:00:00+03:00"
+  },
+  {
+   "n": 18,
+   "video_id": "RqSget84mU8",
+   "publish_at": "2026-12-29T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -218,7 +229,9 @@
   "2026-12-27: Ep16 written, voiced, built (25.8 s, 8 lines/52 words) and uploaded (QkgBHmrjqyQ) for 2026-12-27 19:00. New art: wall_open.png, steps_clean.png, cistern_figure.png (kit/ep1/draw_ep16.py). Avoid leyla_whisper.png in cistern scenes (daytime campus background). TTS OOM-killed once; restart fine.",
   "2026-12-27 analytics (last 7d): Bölüm 12 1063 views 48%, Bölüm 13 740 views 48%, Bölüm 11 228 views 74%, Yerebatan Short 318 views 45%. Newer episodes now gaining views; '130 yıllık' number hooks hold ~48%. No playlist yet.",
   "2026-12-28: Ep17 written, voiced, built (27.2 s, 9 lines/45 words) and uploaded (yWc-9Vtn5Ps) for 2026-12-28 19:00. New art: cistern_men.png, emre_shout.png, run_up.png (kit/ep1/draw_ep17.py). TTS OOM-killed once; restart fine. Ep18 continues from the flashing headlights in the mirror (Emre loses the tail; unknown message).",
-  "2026-12-28 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 860 views 48%, Bölüm 11 228 views 74%, Bölüm 14 118 views 98% (early, small sample), Yerebatan Short 317 views 45%. Sarnıç/number hooks holding; no playlist yet."
+  "2026-12-28 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 860 views 48%, Bölüm 11 228 views 74%, Bölüm 14 118 views 98% (early, small sample), Yerebatan Short 317 views 45%. Sarnıç/number hooks holding; no playlist yet.",
+  "2026-12-29: Ep18 written, voiced, built (28.8 s, 10 lines/57 words: slightly long, keep ep19 to ~8-9 lines) and uploaded (RqSget84mU8) for 2026-12-29 19:00. New art: alley_dark.png, car_pass.png, emre_taxi_grin.png, phone_msg.png, phone_msg_buzz.png (kit/ep1/draw_ep18.py). Message is on Emre's phone, starts 'Deniz,'; ep19 reveals it. TTS OOM-killed once; restart fine.",
+  "2026-12-29 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1001 views 48%, Bölüm 11 228 views 74%, Bölüm 14 120 views 98%, Bölüm 15 54 views 35% (keyhole hook weaker than sarnıç/number hooks). No playlist yet."
  ],
  "pending_built": []
 }
