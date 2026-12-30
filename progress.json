@@ -1,5 +1,5 @@
 {
- "last_episode": 18,
+ "last_episode": 19,
  "episodes": [
   {
    "n": 1,
@@ -108,6 +108,12 @@
    "title": "Emre'nin Planı",
    "summary": "Hook: at midnight a black car would not leave our tail. Emre grips the wheel ('Sıkı tutunun'), turns into a dark narrow alley, kills the lights and waits in the shadow; the black car speeds past. Silence; Emre laughs: 'Onları kaybettik.' Then Emre's phone buzzes: a message from an unknown number at 00:47, preview starts 'Deniz,'. Uploaded title: 'Gece 00:47'de bilinmeyen numaradan mesaj geldi | Bölüm 18'.",
    "ending": "Ve mesajın ilk kelimesi, benim adımdı."
+  },
+  {
+   "n": 19,
+   "title": "Mesaj",
+   "summary": "Hook: an unknown number wrote 'Haritanın ikinci yarısı bende.' In the dark taxi Emre hands Deniz the phone; she reads it aloud: 'Deniz, haritanın ikinci yarısı bende. Yarın, Galata, 06:00.' Leyla opens the map: one edge is torn; the map was always half and they never noticed. Emre: 'Bu kesin bir tuzak.' The message is signed with one word. Uploaded title: 'Haritanın diğer yarısı kimde? Sabah 6'da Galata | Bölüm 19'.",
+   "ending": "Ama mesajın sonunda, tek bir kelime vardı. Bekçi."
   }
  ],
  "total_episodes": 48,
@@ -116,7 +122,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-30T19:00:00+03:00",
+ "next_slot": "2026-12-31T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -193,6 +199,11 @@
    "n": 18,
    "video_id": "RqSget84mU8",
    "publish_at": "2026-12-29T19:00:00+03:00"
+  },
+  {
+   "n": 19,
+   "video_id": "N4k3zuOlLd8",
+   "publish_at": "2026-12-30T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -231,7 +242,9 @@
   "2026-12-28: Ep17 written, voiced, built (27.2 s, 9 lines/45 words) and uploaded (yWc-9Vtn5Ps) for 2026-12-28 19:00. New art: cistern_men.png, emre_shout.png, run_up.png (kit/ep1/draw_ep17.py). TTS OOM-killed once; restart fine. Ep18 continues from the flashing headlights in the mirror (Emre loses the tail; unknown message).",
   "2026-12-28 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 860 views 48%, Bölüm 11 228 views 74%, Bölüm 14 118 views 98% (early, small sample), Yerebatan Short 317 views 45%. Sarnıç/number hooks holding; no playlist yet.",
   "2026-12-29: Ep18 written, voiced, built (28.8 s, 10 lines/57 words: slightly long, keep ep19 to ~8-9 lines) and uploaded (RqSget84mU8) for 2026-12-29 19:00. New art: alley_dark.png, car_pass.png, emre_taxi_grin.png, phone_msg.png, phone_msg_buzz.png (kit/ep1/draw_ep18.py). Message is on Emre's phone, starts 'Deniz,'; ep19 reveals it. TTS OOM-killed once; restart fine.",
-  "2026-12-29 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1001 views 48%, Bölüm 11 228 views 74%, Bölüm 14 120 views 98%, Bölüm 15 54 views 35% (keyhole hook weaker than sarnıç/number hooks). No playlist yet."
+  "2026-12-29 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1001 views 48%, Bölüm 11 228 views 74%, Bölüm 14 120 views 98%, Bölüm 15 54 views 35% (keyhole hook weaker than sarnıç/number hooks). No playlist yet.",
+  "2026-12-30: Ep19 written, voiced, built (28.8 s, 9 lines/57 words) and uploaded (N4k3zuOlLd8) for 2026-12-30 19:00. New art: phone_full.png, phone_bekci.png, emre_taxi_serious.png, leyla_back.png, map_torn.png, galata.png (kit/ep1/draw_ep19.py). Message signed 'Bekçi' (echoes the map note 'Bulan, bekçi olur'); ep20: at dawn in Galata the sender is Rıza Bey. TTS ran clean (no OOM).",
+  "2026-12-30 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1002 views 48%, Bölüm 16 791 views 54% ('gizli bir kapı açıldı 😨'), Bölüm 14 121 views 98%, Bölüm 15 54 views 35%. Reveal/discovery hooks with an emoji hold best. No playlist yet."
  ],
  "pending_built": []
 }
