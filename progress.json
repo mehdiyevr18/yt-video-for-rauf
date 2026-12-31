@@ -1,5 +1,5 @@
 {
- "last_episode": 19,
+ "last_episode": 20,
  "episodes": [
   {
    "n": 1,
@@ -114,6 +114,12 @@
    "title": "Mesaj",
    "summary": "Hook: an unknown number wrote 'Haritanın ikinci yarısı bende.' In the dark taxi Emre hands Deniz the phone; she reads it aloud: 'Deniz, haritanın ikinci yarısı bende. Yarın, Galata, 06:00.' Leyla opens the map: one edge is torn; the map was always half and they never noticed. Emre: 'Bu kesin bir tuzak.' The message is signed with one word. Uploaded title: 'Haritanın diğer yarısı kimde? Sabah 6'da Galata | Bölüm 19'.",
    "ending": "Ama mesajın sonunda, tek bir kelime vardı. Bekçi."
+  },
+  {
+   "n": 20,
+   "title": "Şafak",
+   "summary": "Hook: the man waiting for us at six in the morning was my grandfather's oldest friend. At dawn Galata is empty; an old man waits at the foot of the tower. He turns his face to the light: Rıza Bey, the grandfather's friend of forty years, a sahaf. 'Bekçi benim. Haritanın yarısı da bende.' He hands Deniz a yellowed envelope addressed 'Deniz'e' in the grandfather's handwriting. Reading the first line of the letter, her hands tremble. Uploaded title: 'Bekçi kim? Dedemin 40 yıllık dostu çıktı 😨 | Bölüm 20'.",
+   "ending": "Mektubun ilk satırını okuyunca, ellerim titredi."
   }
  ],
  "total_episodes": 48,
@@ -122,7 +128,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2026-12-31T19:00:00+03:00",
+ "next_slot": "2027-01-01T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -204,6 +210,11 @@
    "n": 19,
    "video_id": "N4k3zuOlLd8",
    "publish_at": "2026-12-30T19:00:00+03:00"
+  },
+  {
+   "n": 20,
+   "video_id": "IhgKlENDYMo",
+   "publish_at": "2026-12-31T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -244,7 +255,9 @@
   "2026-12-29: Ep18 written, voiced, built (28.8 s, 10 lines/57 words: slightly long, keep ep19 to ~8-9 lines) and uploaded (RqSget84mU8) for 2026-12-29 19:00. New art: alley_dark.png, car_pass.png, emre_taxi_grin.png, phone_msg.png, phone_msg_buzz.png (kit/ep1/draw_ep18.py). Message is on Emre's phone, starts 'Deniz,'; ep19 reveals it. TTS OOM-killed once; restart fine.",
   "2026-12-29 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1001 views 48%, Bölüm 11 228 views 74%, Bölüm 14 120 views 98%, Bölüm 15 54 views 35% (keyhole hook weaker than sarnıç/number hooks). No playlist yet.",
   "2026-12-30: Ep19 written, voiced, built (28.8 s, 9 lines/57 words) and uploaded (N4k3zuOlLd8) for 2026-12-30 19:00. New art: phone_full.png, phone_bekci.png, emre_taxi_serious.png, leyla_back.png, map_torn.png, galata.png (kit/ep1/draw_ep19.py). Message signed 'Bekçi' (echoes the map note 'Bulan, bekçi olur'); ep20: at dawn in Galata the sender is Rıza Bey. TTS ran clean (no OOM).",
-  "2026-12-30 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1002 views 48%, Bölüm 16 791 views 54% ('gizli bir kapı açıldı 😨'), Bölüm 14 121 views 98%, Bölüm 15 54 views 35%. Reveal/discovery hooks with an emoji hold best. No playlist yet."
+  "2026-12-30 analytics (last 7d): Bölüm 12 1149 views 48%, Bölüm 13 1002 views 48%, Bölüm 16 791 views 54% ('gizli bir kapı açıldı 😨'), Bölüm 14 121 views 98%, Bölüm 15 54 views 35%. Reveal/discovery hooks with an emoji hold best. No playlist yet.",
+  "2026-12-31: Ep20 written, voiced, built (28.3 s after dropping one line; first cut 30.2 s with 10 lines/62 words: keep to ~9 lines/55 words) and uploaded (IhgKlENDYMo) for 2026-12-31 19:00. New art: galata_dawn.png, galata_man.png, riza.png, riza_bekci.png (Rıza Bey: grey flat cap, white beard, gold rectangular glasses, brown tweed coat, green waistcoat), emre_front.png (unused), envelope.png, letter_open.png (kit/ep1/draw_ep20.py, riza() character there). Ep21: the letter's first line, then Rıza's half joins the map and a new route appears. TTS OOM-killed once; restart fine.",
+  "2026-12-31 analytics (last 7d): Bölüm 13 1004 views 48%, Bölüm 16 793 views 54%, Bölüm 17 466 views 39% ('3 adam bize doğru yürüyordu'), Bölüm 12 201 views 47%, Bölüm 14 121 views 98%, Bölüm 15 54 views 35%. Discovery hooks beat threat/chase hooks. No playlist yet."
  ],
  "pending_built": []
 }
