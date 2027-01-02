@@ -1,5 +1,5 @@
 {
- "last_episode": 21,
+ "last_episode": 22,
  "episodes": [
   {
    "n": 1,
@@ -126,6 +126,12 @@
    "title": "İkinci Yarı",
    "summary": "Hook: joining the two halves revealed a new route on the map. The letter's first line: 'Deniz, haritanın yarısını bilerek sakladım.' Rıza Bey takes out the missing half; Leyla lays the two pieces side by side; the torn edges fit exactly. The line starting at the cistern now goes deeper; at the route's end a small door is drawn (Mühür mark on it). Meanwhile Leyla secretly photographs the map. Uploaded title: '2 yarı birleşti, haritada gizli bir kapı çıktı 😨 | Bölüm 21'.",
    "ending": "O sırada Leyla, haritanın fotoğrafını gizlice çekti."
+  },
+  {
+   "n": 22,
+   "title": "Leyla'nın Telefonu",
+   "summary": "Hook: at two at night Leyla whispered into her phone: 'Harita bende.' Deniz had seen Leyla secretly photograph the map but kept quiet. They spent the night in Rıza Bey's shop; when everyone slept, Leyla slipped out. Deniz followed her down the alley; at a street corner under a lamp Leyla was on the phone with someone. Deniz heard one sentence clearly: 'Harita bende, yarın getiriyorum.' Suddenly Deniz felt a breath behind her: it was Emre, who had heard everything too. Uploaded title: \"Gece 2'de arkadaşım fısıldadı: Harita bende 😨 | Bölüm 22\".",
+   "ending": "Arkamdaki Emre'ydi, o da her şeyi duymuştu."
   }
  ],
  "total_episodes": 48,
@@ -134,7 +140,7 @@
   "19:00"
  ],
  "timezone": "Europe/Istanbul (+03:00)",
- "next_slot": "2027-01-02T19:00:00+03:00",
+ "next_slot": "2027-01-03T19:00:00+03:00",
  "youtube_account": "212197",
  "scheduled": [
   {
@@ -226,6 +232,11 @@
    "n": 21,
    "video_id": "nnLon_EVoSg",
    "publish_at": "2027-01-01T19:00:00+03:00"
+  },
+  {
+   "n": 22,
+   "video_id": "iUVrEFYx8sw",
+   "publish_at": "2027-01-02T19:00:00+03:00"
   }
  ],
  "published_before": [
@@ -270,7 +281,9 @@
   "2026-12-31: Ep20 written, voiced, built (28.3 s after dropping one line; first cut 30.2 s with 10 lines/62 words: keep to ~9 lines/55 words) and uploaded (IhgKlENDYMo) for 2026-12-31 19:00. New art: galata_dawn.png, galata_man.png, riza.png, riza_bekci.png (Rıza Bey: grey flat cap, white beard, gold rectangular glasses, brown tweed coat, green waistcoat), emre_front.png (unused), envelope.png, letter_open.png (kit/ep1/draw_ep20.py, riza() character there). Ep21: the letter's first line, then Rıza's half joins the map and a new route appears. TTS OOM-killed once; restart fine.",
   "2026-12-31 analytics (last 7d): Bölüm 13 1004 views 48%, Bölüm 16 793 views 54%, Bölüm 17 466 views 39% ('3 adam bize doğru yürüyordu'), Bölüm 12 201 views 47%, Bölüm 14 121 views 98%, Bölüm 15 54 views 35%. Discovery hooks beat threat/chase hooks. No playlist yet.",
   "2027-01-01: Ep21 written, voiced, built (27.5 s, 9 lines/53 words) and uploaded (nnLon_EVoSg) for 2027-01-01 19:00. New art: letter_line.png, riza_half.png, halves.png, map_joined.png, map_door.png, leyla_photo.png (kit/ep1/draw_ep21.py). Ep22 continues: Deniz notices Leyla's photo, later overhears her secret phone call. TTS OOM-killed once; restart fine.",
-  "2027-01-01 analytics (last 7d): Bölüm 18 1045 views 56% ('Gece 00:47'de bilinmeyen numaradan mesaj' - time + mystery hook), Bölüm 16 793 views 54%, Bölüm 17 471 views 39%, Bölüm 13 264 views 49%, Bölüm 14 121 views 98%. Concrete time/number + discovery hooks hold best; threat hooks weaker. No playlist yet."
+  "2027-01-01 analytics (last 7d): Bölüm 18 1045 views 56% ('Gece 00:47'de bilinmeyen numaradan mesaj' - time + mystery hook), Bölüm 16 793 views 54%, Bölüm 17 471 views 39%, Bölüm 13 264 views 49%, Bölüm 14 121 views 98%. Concrete time/number + discovery hooks hold best; threat hooks weaker. No playlist yet.",
+  "2027-01-02: Ep22 written, voiced, built (28.8 s, 9 lines/56 words) and uploaded (iUVrEFYx8sw) for 2027-01-02 19:00. New art: leyla_call.png, leyla_call_far.png, shop_door_night.png, deniz_follow.png, deniz_breath.png, emre_dark.png (kit/ep1/draw_ep22.py). H00 zoom 1.7 put the caption over Leyla's mouth; 1.5 centred .53 is fine. Ep23 (Şüphe): Emre confronts/distrusts Leyla, the team splits. TTS OOM-killed once; restart fine.",
+  "2027-01-02 analytics (last 7d): Bölüm 18 1184 views 58% ('Gece 00:47' time hook) still best, Bölüm 16 793 views 54%, Bölüm 13 144 views 54%, Bölüm 19 112 views 47%, Bölüm 17 471 views 39% (threat hook weakest). Time/number + discovery hooks hold best. No playlist yet."
  ],
  "pending_built": []
 }
